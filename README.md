@@ -1,9 +1,12 @@
 # LEAP-AI Execution System
-### Compiler + Runner | Evidence-Aware AI workflow engineering
 
-[Architecture](docs/ARCHITECTURE.md) · [Quick start](QUICK_START.md) · [Final Compiler build](compiler/final-2026-11-02/README.md) · [Verified Cases 1–3](evidence/cases-1-3/README.md) · [Case 4 API](case4/README.md) · [Verification](docs/VERIFICATION.md)
+**Scenario.** A grants team needs to decide which awards it can release. The model interprets the request. The compiler turns the rules into a contract a reviewer can inspect. A separate runner enforces the steps that contract allows.
 
-**LEAP turns natural-language business requests into inspectable contracts, then executes them through a separate evidence-aware Runner.** It is a human-directed system built with Python orchestration, XML/JSON schemas, explicit role-specific host exchanges, provenance checks, conditional execution and challenge checkpoints. The host model performs interpretation and task-world work; the Python runtimes enforce structure, hashes and legal execution states.
+**Value.** In the published grant case, the proposed awards totaled $1,850. The system held the release because the required human approval was missing. A reviewer can trace that decision to the contract and the recorded evidence. [See the grant case](docs/VERIFICATION.md)
+
+[Architecture](docs/ARCHITECTURE.md) · [Quick start](QUICK_START.md) · [Compiler Final Build (2026-11-02)](compiler/final-2026-11-02/README.md) · [Verified Cases 1–3](evidence/cases-1-3/README.md) · [Case 4 API](case4/README.md) · [Verification](docs/VERIFICATION.md)
+
+LEAP is a human-directed system built with Python orchestration, XML/JSON schemas, explicit role-specific host exchanges, provenance checks, conditional execution and challenge checkpoints. The host model performs interpretation and task-world work; the Python runtimes enforce structure, hashes and legal execution states.
 
 ## Origins
 
