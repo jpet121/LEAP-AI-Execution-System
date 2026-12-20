@@ -1,8 +1,35 @@
 # LEAP-AI Execution System
 
-**Scenario.** A grants team needs to decide which awards it can release. The model interprets the request. The compiler turns the rules into a contract a reviewer can inspect. A separate runner enforces the steps that contract allows.
+Trace how approval controls stop an AI workflow from releasing grant awards without a required human decision.
 
-**Value.** In the published grant case, the proposed awards totaled $1,850. The system held the release because the required human approval was missing. A reviewer can trace that decision to the contract and the recorded evidence. [See the grant case](docs/VERIFICATION.md)
+**Who it helps**
+
+Teams that review automated decisions.
+
+## Why it matters
+
+A grant calculation can be correct while the release still lacks approval.
+
+The runner checks the proposed action against a written contract and records why it stopped.
+
+## Quick start
+
+Use the published grant example.
+
+1. Open the [verification record](docs/VERIFICATION.md).
+2. Find the $1,850 award total and check the approval requirement.
+
+**Expected result**
+
+The record shows why the system held the release.
+
+## Limits
+
+The example demonstrates a control. It does not authorize real payments.
+
+## Help
+
+See the execution steps below to trace the contract.
 
 [Architecture](docs/ARCHITECTURE.md) · [Quick start](QUICK_START.md) · [Compiler Final Build (2026-11-02)](compiler/final-2026-11-02/README.md) · [Verified Cases 1–3](evidence/cases-1-3/README.md) · [Case 4 API](case4/README.md) · [Verification](docs/VERIFICATION.md)
 
