@@ -1,14 +1,12 @@
 # LEAP-AI Execution System
 
-Trace how approval controls stop an AI workflow from releasing grant awards without a required human decision.
+LEAP AI Execution System turns business requests into structured instructions that people can inspect before execution.  The Compiler converts a request into an XML contract that defines the work and its controls. The Runner uses that contract to control execution and record results.
 
 **Who it helps**
 
 Teams that review automated decisions.
 
 ## Why it matters
-
-A grant calculation can be correct while the release still lacks approval.
 
 The runner checks the proposed action against a written contract and records why it stopped.
 
