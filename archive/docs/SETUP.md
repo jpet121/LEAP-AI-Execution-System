@@ -1,6 +1,6 @@
 # Developer setup, recovery, and smoke testing
 
-**Not required for daily users:** The regular LEAP workflow is natural language plus `COMPILE` in the existing Compiler Project, followed by XML plus `RUN` in the separate Runner Project. The commands below are for technical installation, inspection, and independent verification only. See [Quick Start](../QUICK_START.md).
+**Not required for daily users:** The regular LEAP workflow is natural language plus `COMPILE` in the existing Compiler Project, followed by XML plus `RUN` in the separate Runner Project. The commands below are for technical installation, inspection, and independent verification only. See [Quick Start](../../QUICK_START.md).
 
 ## 1. Obtain the original intact runtime ZIPs
 

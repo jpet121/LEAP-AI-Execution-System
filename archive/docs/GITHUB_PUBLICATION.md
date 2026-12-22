@@ -7,10 +7,10 @@
 3. For browser-only GitHub use, upload files in groups. Every individual release `.partNN` is **under 2 MiB**; the smaller parts preserve the exact original ZIP bytes and support reliable upload through the connected GitHub interface. Keep all numbered parts and `archive_manifest.json` in their exact folders.
 4. Verify nested folders in the GitHub tree, especially `compiler/source`, `runner/source`, `examples`, `releases`, `tools` and `docs`. The repository root must contain `README.md`.
 5. After a local clone, run `python tools/verify_repo.py`, `python -m unittest discover -s tests -v`, and (on a compatible Python host) the runtime self-checks and preflights from [SETUP](SETUP.md).
-6. Review [Licensing notice](../LICENSE-NOTE.md), [Third-party notices](../THIRD_PARTY_NOTICES.md), the **limitations**, and the **Project settings gap** before publication. Do not publish proprietary settings, customer data or API credentials. The current release contains no first-party reuse license.
+6. Review [Licensing notice](../../LICENSE-NOTE.md), [Third-party notices](../THIRD_PARTY_NOTICES.md), the **limitations**, and the **Project settings gap** before publication. Do not publish proprietary settings, customer data or API credentials. The current release contains no first-party reuse license.
 7. For users, the only commands are `COMPILE` in the existing Compiler Project and `RUN` in the existing Runner Project. Do not present reconstruction, CLI, or self-check commands as required daily steps.
 
-**Routine user workflow:** [QUICK_START.md](../QUICK_START.md). Engineering commands in this guide are only for repository upload and independent verification.
+**Routine user workflow:** [QUICK_START.md](../../QUICK_START.md). Engineering commands in this guide are only for repository upload and independent verification.
 
 **Recommended GitHub topics:** `ai-engineering`, `python`, `llm-orchestration`, `requirements-engineering`, `structured-output`, `xml`, `verification`, `human-in-the-loop`, `evidence-traceability`, `software-assurance`.
 

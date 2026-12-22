@@ -15,7 +15,7 @@ class TestRepositoryIntegrity(unittest.TestCase):
     def test_historical_examples(self):
         self.assertEqual(len(check()['historical_examples']), 2)
     def test_public_stated_limitations(self):
-        text=(ROOT/'README.md').read_text()
+        text=(ROOT.parent/'README.md').read_text()
         self.assertIn('Final Build (2026-11-02)',text)
         self.assertIn('Case 4',text)
         self.assertIn('release HOLD',text)
