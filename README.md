@@ -2,6 +2,8 @@
 
 Compile natural-language requests into reusable XML, then run the saved file in a fresh Codex chat on Linux or Windows.
 
+Inspired by **Chris Mercer’s [LEAP design pattern](https://github.com/tomi-mercer/leap-design-pattern)** (Logically Engineered Automatable Prompts).
+
 **Who it helps**
 
 People who repeat a task across chats or share a reviewed set of instructions with a teammate.
