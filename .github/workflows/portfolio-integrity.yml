@@ -1,23 +1,19 @@
-name: Portfolio integrity and frozen case evidence
-on:
-  push:
-  pull_request:
+name: LEAP folder checks
+on: [push, pull_request]
+permissions:
+  contents: read
 jobs:
   verify:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: archive
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Verify historical source and case evidence
-        run: python tools/verify_repo.py
-      - name: Verify final Compiler and Case 4 published source snapshot
-        run: python tools/verify_portfolio_publication.py
-      - name: Verify three exact exported runs
-        run: python tools/verify_cases_1_3.py
-      - name: Run repository tests
-        run: python -m unittest discover -s tests -v
+      - name: Check the current entry point and integrity command
+        run: |
+          python -B LEAP/AGENTS.md --help
+          file=LEAP/AGENTS.md
+          python -B "$file" --check "$file" "$(sha256sum "$file" | cut -d' ' -f1)"

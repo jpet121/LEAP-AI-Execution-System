@@ -40,18 +40,8 @@ The XML preserves the specification. Open-ended wording can vary. Integrity chec
 
 See the [quick start](QUICK_START.md) for file locations, verification and help with a held run.
 
-## Earlier builds and evidence
-
-The [single-file folder build](LEAP/) combines Compile and Run in Codex. The historical projects below used separate runtimes and receipts. Their evidence covers those versions only.
-
-- [Compiler Final Build (2026-11-02)](archive/compiler/final-2026-11-02/README.md) · [Runner source](archive/runner/source/) · [Architecture](archive/docs/ARCHITECTURE.md) · [Project setup](archive/docs/SETUP.md)
-- [Verified Cases 1–3](archive/evidence/cases-1-3/README.md) · [Verification limits](archive/docs/VERIFICATION.md). The grant example illustrates an approval requirement. It authorizes no payments.
-- [Case 4 reconciliation API](archive/case4/README.md) · [release HOLD](archive/case4/reconciliation-api/evidence/RELEASE_READINESS.md) · [CI results](https://github.com/jpet121/LEAP-AI-Execution-System/actions/workflows/case4-reconciliation-api.yml)
-
-The earlier offline wheelhouse and original runtime archives are **not stored in this Git tree**. See [release availability](archive/releases/README.md) and [project settings limitations](archive/docs/PROJECT_SETTINGS_GAP.md).
-
 ## Origins
 
 LEAP is the portfolio-facing name; the runtime is internally called **Prompt Forge**. Chris Mercer originated the [L.E.A.P. design pattern](https://github.com/tomi-mercer/leap-design-pattern) and the NITWYT ecosystem inspired this project. This is an independently developed Compiler/Runner engineering system, **not an official upstream LEAP or NITWYT release**. The owner directed design and testing and used AI-assisted coding/review. Attribution is not a claim that the upstream code was copied or that this project carries upstream endorsement.
 
-**License:** Source-visible portfolio without a general first-party open-source license; see [licensing notice](LICENSE-NOTE.md) and [third-party notices](archive/THIRD_PARTY_NOTICES.md). Third-party bundled wheels carry their own terms. Do not mistake repository visibility for permission to reuse code.
+**License:** Source-visible portfolio without a general first-party open-source license; see [licensing notice](LICENSE-NOTE.md) and [third-party notices](THIRD_PARTY_NOTICES.md). Earlier distributions included third-party packages under their own terms. Do not mistake repository visibility for permission to reuse code.
